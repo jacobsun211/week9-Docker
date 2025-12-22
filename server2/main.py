@@ -39,4 +39,4 @@ def create_item(item: Item):
 
 
 
-# python -m uvicorn server2.main:app --host 0.0.0.0 --port 8001 --reload
+# python -m uvicorn server1.main:app --host 0.0.0.0 --port 8001 --reload
