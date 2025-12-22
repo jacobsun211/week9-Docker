@@ -8,7 +8,6 @@ app = FastAPI()
 
 
 class Item(BaseModel):
-    id:int
     name: str
     quantity: int
 
@@ -16,7 +15,7 @@ class Item(BaseModel):
 @app.get("/items")
 def get_items():
     with DB_PATH.open("r", encoding="utf-8") as f:
-        data = json.load(f)     
+        data = json.load(f)
 
     return data                      
 
